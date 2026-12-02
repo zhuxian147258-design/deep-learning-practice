@@ -7,6 +7,7 @@
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── 1.认识Numpy和配置环境.py
 ├── 10.数组的组合(1).py
@@ -30,8 +31,7 @@
 ├── array.txt
 ├── datingTestSet2.txt
 ├── fill_data.py
-├── 数据填充.py
-├── 数组的选取与修改.py
+├── README.md
 └── ...
 ```
 
